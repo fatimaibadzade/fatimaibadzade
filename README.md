@@ -2,6 +2,7 @@ Fatima Ibadzada
 Software Developer | Full-Stack Development
 
 I enjoy building modern web applications and learning how frontend and backend technologies work together. I’m interested in writing clean, maintainable code and turning ideas into practical solutions.
+
 About Me
 - Focused on frontend and backend development.
 - Interested in building scalable and maintainable applications.
