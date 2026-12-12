@@ -8,23 +8,28 @@ About Me
 - Continuously learning new tools and improving my development skills.
 - This GitHub profile includes my projects, experiments, and learning progress.
 Tech Stack
+
 Frontend
 - HTML5, CSS3
 - JavaScript, TypeScript
 - React
+  
 Backend
 - C#, .NET, ASP.NET Core
 - Node.js
+  
 Programming Languages
 - C#
 - Java
 - Python
 - JavaScript
 - TypeScript
+  
 Database & Tools
 - SQL, Microsoft SQL Server
 - Git, GitHub
 - Visual Studio, Visual Studio Code
+  
 Core Skills
 - Frontend Development
 - Backend Development
@@ -34,12 +39,16 @@ Core Skills
 - Object-Oriented Programming
 - Version Control
 - Problem Solving
+  
 Current Learning Focus
 React · TypeScript · C# · .NET · ASP.NET Core · Node.js · Java · Python · REST APIs · SQL
+
 Languages
 - Azerbaijani — Fluent
 - Russian — Fluent
 - English — Intermediate
 Career Objective
+
 To continue growing as a Full-Stack Developer and contribute to the development of reliable, scalable, and high-quality software.
+
 Always learning, always building.
